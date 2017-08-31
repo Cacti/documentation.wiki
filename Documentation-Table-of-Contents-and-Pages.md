@@ -1,9 +1,12 @@
+All,
+
+As part of the rewrite of the Cacti documentation, I have pulled together the Table of Contents from the 0.8.x manual.  This document will be reworked until such time as the top level material is agreed to.  After which, we will document each section into separate markdown files tied together back to the main index.md file in the documentation repository.
+
 # Table of Contents
 
 ## Installation
 * Requirements
 * Installing Under Unix
-
         Required Packages for RPM-based Operating Systems
         Ports for FreeBSD
         Configure PHP
@@ -18,23 +21,19 @@
 ## Basics
 
 * Principles of Operation
-
         Data Retrieval
         Data Storage
         Data Presentation
 
 * Graph Overview
 * How to Graph Your Network
-
         Creating a Device
         Creating the Graphs
 
 * Viewing Graphs
-
         Graph Trees
 
 * User Management
-
         Editing an existing User
         Creating a New User
         Copying a user
@@ -47,7 +46,6 @@
 
 * Graph a Single SNMP OID
 * Data Input Methods
-
         Creating a Data Input Method
         Making Your Scripts Work With Cacti
 
@@ -73,26 +71,22 @@
 
 ## Help
 
-    16. How To
-
+* How To
         Simplest Method of Going from Script to Graph (Walkthrough)
 
-    17. Frequently Asked Questions
+* Frequently Asked Questions
 
-V. Reference
+## Reference
 
-    18. Variables
-
+* Variables
         Graph Variables
         Host Variables
 
-    19. RRDTool Specific Features
-
+* RRDTool Specific Features
         GPRINT Presets
         CDEFs
 
-    20. Command Line Scripts
-
+* Command Line Scripts
         Rebuild Poller Cache
         Re-Index Hosts
         Empty Poller Output Table
@@ -105,8 +99,7 @@ V. Reference
         Add Items to a Tree
         Add Graph Permissions
 
-    21. Debugging
-
+* Debugging
         Check Cacti Log File
         Check Basic Data Gathering
         Check cacti's poller
