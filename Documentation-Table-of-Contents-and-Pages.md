@@ -1,8 +1,8 @@
 # Table of Contents
-I. Installation
 
-    1. Requirements
-    2. Installing Under Unix
+## Installation
+* Requirements
+* Installing Under Unix
 
         Required Packages for RPM-based Operating Systems
         Ports for FreeBSD
@@ -12,28 +12,28 @@ I. Installation
         Install and Configure Cacti
         (Optional) Install and Configure Spine
 
-    3. Installing Under Windows
-    4. Upgrading Cacti
+* Installing Under Windows
+* Upgrading Cacti
 
-II. Basics
+## Basics
 
-    5. Principles of Operation
+* Principles of Operation
 
         Data Retrieval
         Data Storage
         Data Presentation
 
-    6. Graph Overview
-    7. How to Graph Your Network
+* Graph Overview
+* How to Graph Your Network
 
         Creating a Device
         Creating the Graphs
 
-    8. Viewing Graphs
+* Viewing Graphs
 
         Graph Trees
 
-    9. User Management
+* User Management
 
         Editing an existing User
         Creating a New User
@@ -43,38 +43,35 @@ II. Basics
         Delete Users
         Guest (Anonymous) Access
 
-III. Advanced Topics
+## Advanced Topics
 
-    10. Graph a Single SNMP OID
-    11. Data Input Methods
+* Graph a Single SNMP OID
+* Data Input Methods
 
         Creating a Data Input Method
         Making Your Scripts Work With Cacti
 
-    12. Data Queries
-
+* Data Queries
         Creating a Data Query
         SNMP Query XML Syntax
         Script Query XML Syntax
 
-    13. Templates
-
+* Templates
         Data Templates
         Graph Templates
         Host Templates
         Import Templates
         Export Templates
 
-    14. PHP Script Server
-
+* PHP Script Server
         Using the Script Server
         Upgrade Steps for the Example HostMib Data Queries
         Migration of Existing PHP Scripts to Script Server
         Testing Your Script in the Script Server
 
-    15. Spine
+* Spine
 
-IV. Help
+## Help
 
     16. How To
 
