@@ -21,11 +21,22 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
 ## Basics
 
 * Principles of Operation
-        Data Retrieval
-        Data Storage
-        Data Presentation
+- Data Source Profiles
+- Data Retrieval
+- Data Storage
+- Data Presentation
 
-* Graph Overview
+* Graph Creation and Management Overview
+- Graphs
+- Aggregate Graphs
+- Graph Templates
+- Aggregate Templates
+- Graph Items
+  - Gprint Presets
+  - CDEFS
+  - VDEFS
+  - Colors
+  - Color Templates
 * How to Graph Your Network
         Creating a Device
         Creating the Graphs
