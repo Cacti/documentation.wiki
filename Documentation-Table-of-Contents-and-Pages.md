@@ -5,33 +5,75 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
 # Table of Contents
 
 ## Installation
+
 ### Requirements
+
 ### Installing Under UNIX/Linux
-    * Required Packages for RPM-based Operating Systems
-    * Ports for FreeBSD
-    * Configure PHP
-    * Configure the Webserver (Apache)
-    * Configure MySQL
-    * Install and Configure Cacti
-    * (Optional) Install and Configure Spine
+1. Required Packages for RPM-based Operating Systems
+2. Ports for FreeBSD
+3. Configure PHP
+4. Configure the Webserver (Apache)
+5. Configure MySQL
+6. Install and Configure Cacti
+7. (Optional) Install and Configure Spine
 
 ### Installing Under Windows
+
 ### Upgrading Cacti
 
 ## Basics
 
 ### Principles of Operation
-    * Data Source Profiles
-    * Data Retrieval
-    * Data Storage
-    * Data Presentation
+
+#### Architecture
+1. Main Cacti Web Server and Poller
+2. Remote Data Collectors
+3. Devices
+4. Plugins
+
+#### Data Collection Process
+1. Data Collectors/Pollers
+2. Poller Items
+3. Poller Output
+4. RRDfile Storage
+5. Plugin Interaction
+
+#### Data Source Construction and Organization
+1. RRDfile Layout and Design
+   - Data Sources
+   - Round Robin Archives
+   - GUAGE, COUNTER, DERIVE
+   - Consolidation Functions
+   - Steps, Rows, XFiles Factor, Heartbeat
+2. Data Source Profiles
+   - Poller Interval
+   - Round Robin Archives
+   - Consolidation Functions
+   - Steps, Rows, and Heartbeat
+2. Data Retrieval Methods
+   - SNMP Get 
+   - SNMP Walk
+   - Script Based
+   - Script Server Based
+3. Data Queries
+   - Theory of Operation
+   - Input, Output and Input/Output Variables
+   - XML Files and Design
+   - Re-Indexing and Methods
+   - Script Design and Structure
+   - Mapping XML Columns to RRDfile Data Sources
+3. Data Storage
+   - RRA Directory
+   - Structured Paths
+   - RRD Proxy
 
 ### Graph Creation and Management Overview
-    * Graphs
-    * Aggregate Graphs
-    * Graph Templates
-    * Aggregate Templates
-    * Graph Items
+1. New Graphs
+2. Graph Management
+3. Aggregate Graph Management
+4. Graph Templates
+5. Aggregate Templates
+6. Graph Items
       - Gprint Presets
       - CDEFS
       - VDEFS
@@ -39,25 +81,46 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
       - Color Templates
 
 ### How to Graph Your Network
-    * Device, Graph and Tree Automation
-    * Creating a Device
-    * Creating the Graphs
+1. Device, Graph and Tree Automation
+2. Creating a Device
+3. Creating the Graphs
 
 ### Viewing Graphs
-    * Graph Tree View
-    * Graph List View
-    * Graph Preview
+1. Graph Tree View
+2. Graph List View
+3. Graph Preview
+
+## Authentication Settings
+
+## Authentication Methods
+1. Basic Authentication
+2. Web Basic Authentication
+3. LDAP/AD Authentication
+4. Multiple LDAP/AD Authentication
+
+## User Templates
+1. Template Accounts
+2. Guest Accounts
 
 ### User Management
-    * Editing a User
-    * Creating a User
-    * Copying a User
-    * Enable/Disable Users
-    * Batch Copy Users
-    * Deleting Users
-    * Guest (Anonymous) Access
+1. Editing a User
+2. Creating a User
+3. Copying a User
+4. Enable/Disable Users
+5. Batch Copy Users
+6. Deleting Users
+7. Guest (Anonymous) Access
 
 ### User Group Management
+1. Editing a User Group
+2. Creating a User Group
+3. Copying a User Group
+4. Enable/Disable User Groups
+5. Deleting User groups
+
+## Cacti Settings
+
+## Plugins
 
 ## Advanced Topics
 
