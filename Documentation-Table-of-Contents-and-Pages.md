@@ -4,11 +4,17 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
 
 # Table of Contents
 
+## Preface 
+
+### What is Cacti?
+### Cacti's History
+### Cacti's Future
+
 ## Installation
 
-### Requirements
+### Primary Cacti Requirements
 
-### Installing Under UNIX/Linux
+### Installation
 1. Required Packages for RPM-based Operating Systems
 2. Ports for FreeBSD
 3. Configure PHP
@@ -17,7 +23,7 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
 6. Install and Configure Cacti
 7. (Optional) Install and Configure Spine
 
-### Installing Under Windows
+### Specific Windows Challenges
 
 ### Upgrading Cacti
 
