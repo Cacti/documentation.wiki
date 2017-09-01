@@ -74,11 +74,11 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
 4. Graph Templates
 5. Aggregate Templates
 6. Graph Items
-      - Gprint Presets
-      - CDEFS
-      - VDEFS
-      - Colors
-      - Color Templates
+   - Gprint Presets
+   - CDEFS
+   - VDEFS
+   - Colors
+   - Color Templates
 
 ### How to Graph Your Network
 1. Device, Graph and Tree Automation
@@ -135,6 +135,7 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
 5. Deleting a User Domain
 
 ## Cacti Settings
+
 ### General Settings
 1. Event Logging
 2. Log Settings
@@ -154,7 +155,7 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
 3. Availability/Reachability
 4. Up/Down Settings
 
-### Poller
+### Poller (Data Collection)
 1. General Settings
 2. Spine Specific Execution Parameters
 
@@ -199,93 +200,114 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
 4. Reporting Presets
 5. DNS Options
 
+## Extending the Cacti User Interface and Operations
 
-### Log Settings
-1. 
+### External Links
+1. Page Placement Options
+2. Adding an External Link
+3. Assigning Permissions to External Links
+4. Enabling/Disabling External Links
+5. Removing and External Link
 
 ## Plugins
+1. What is a Plugin
+2. Obtaining Plugins
+3. Testing Plugins
+4. Installing and Enabling Plugins
+5. Disabling a Plugin
+6. Automatic Disabling of a Plugin
+7. Uninstalling a Plugin
 
 ## Advanced Topics
 
 ### Graph a Single SNMP OID
 
 ### Data Input Methods
-    * Creating a Data Input Method
-    * Making Your Scripts Work With Cacti
+1. Creating a Data Input Method
+2. Making Your Scripts Work With Cacti
 
 ### Data Queries
-    * Creating a Data Query
-    * SNMP Query XML Syntax
-    * Script Query XML Syntax
+1. Creating a Data Query
+2. SNMP Query XML Syntax
+3. Script Query XML Syntax
 
 ### Templates
-    * Data Templates
-    * Graph Templates
-    * Device Templates
-    * Aggregate Templates
-    * Color Templates
+1. Data Templates
+2. Graph Templates
+3. Device Templates
+4. Aggregate Templates
+5. Color Templates
 
 ### Import/Export
-    * Import Templates
-    * Export Templates
+1. Import Templates
+2. Export Templates
 
 ### PHP Script Server
-    * Using the Script Server
-    * Upgrade Steps for the Example HostMib Data Queries
-    * Migration of Existing PHP Scripts to Script Server
-    * Testing Your Script in the Script Server
+1. Using the Script Server
+2. Upgrade Steps for the Example HostMib Data Queries
+3. Migration of Existing PHP Scripts to Script Server
+4. Testing Your Script in the Script Server
 
 ### Spine
-    * Running spine in Read Only
-    * Capturing Spine Output
-    * Debugging Spine
-    * Optimizing Spine Threading
-    * Proper Database Configuration
+1. Running spine in Read Only
+2. Capturing Spine Output
+3. Debugging Spine
+4. Optimizing Spine Threading
+5. Proper Database Configuration
 
 ## Help
 
 ### How To
-    * Simplest Method of Going from Script to Graph (Walkthrough)
+1. Simplest Method of Going from Script to Graph (Walkthrough)
 
 ### Frequently Asked Questions
 
 ## Reference
 
 ### Variables
-    * Graph Variables
-    * Device Variables
+1. Graph Variables
+2. Device Variables
 
 ### RRDTool Specific Features
-    * Graph Items
-    * GPRINT Presets
-    * RPN Math
-    * CDEFs
-    * VDEFS
+1. Graph Items
+2. GPRINT Presets
+3. RPN Math
+4. CDEFs
+5. VDEFS
 
 ### Command Line Scripts
-    * Rebuild Poller Cache
-    * Re-Index Hosts
-    * Empty Poller Output Table
-    * Reapply Suggested Names to Graphs
-    * Copy Local Cacti Users
-    * Add a New Device
-    * Associate a Data Query to an existing Host
-    * Associate a Graph Template to an existing Host
-    * Add a New Graph
-    * Add Items to a Tree
-    * Add Graph Permissions
-    * Repair Database
-    * Recalculating Database Cardinality
+1. Rebuild Poller Cache
+2. Re-Index Hosts
+3. Empty Poller Output Table
+4. Reapply Suggested Names to Graphs
+5. Copy Local Cacti Users
+6. Add a New Device
+7. Associate a Data Query to an existing Host
+8. Associate a Graph Template to an existing Host
+9. Add a New Graph
+10. Add Items to a Tree
+11. Add Graph Permissions
+12. Repair Database
+13. Recalculating Database Cardinality
+
+### Plugin Development
+1. How Plugins Interact with a Cacti page
+2. Required Plugin Components
+2. How to Prevent Injection in your Plugins
+3. How to Prevent XSS in your Plugins
+4. How to Upgrade your Plugins
+5. Plugin Hook Reference
 
 ### Debugging
-    * Check Cacti Log File
-    * Check Basic Data Gathering
-    * Check Cacti's poller
-    * Check MySQL updating
-    * Check rrd file updating
-    * Check rrd file ownership
-    * Check rrd file numbers
-    * Check rrdtool graph statement
-    * Miscellaneous
-    * RPM Installation?
-    * Not NaN, but 0 (zero) values?
+1. Check Cacti Log File
+2. Check Basic Data Gathering
+3. Check Cacti's Data Collectors
+4. Check MySQL Health
+5. Check RRDfile Updating
+6. Check RRDfile Structure
+6. Check RRDfile Ownership and Sticky bit
+7. Check RRDfile Numbers and Disk Cache
+8. Check RRDtool Graph Statement
+9. Miscellaneous
+10. RPM Installation?
+11. Not NaN, but 0 (zero) values?
