@@ -116,9 +116,92 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
 2. Creating a User Group
 3. Copying a User Group
 4. Enable/Disable User Groups
-5. Deleting User groups
+5. Deleting User Groups
+
+### User and Group Permissions
+1. Cacti's Realm based Permissions System
+2. Interaction between User and Group permissions
+3. Graph Permissions
+4. Device Permissions
+5. Graph Template Permissions
+6. Tree Permissions
+7. Plugin Permissions
+
+### User Domains
+1. Creating a User Domain
+2. Editing a User Domain
+3. Setting a User Domain as Default
+4. Enable/Disable User Domain
+5. Deleting a User Domain
 
 ## Cacti Settings
+### General Settings
+1. Event Logging
+2. Log Settings
+3. Other Defaults
+4. Other Settings
+5. Automation
+
+### Paths
+1. Required Tool Paths
+2. Logging
+3. Alternative Poller Path
+4. RRD Cleaner
+
+### Device Defaults
+1. General Defaults
+2. SNMP Defaults
+3. Availability/Reachability
+4. Up/Down Settings
+
+### Poller
+1. General Settings
+2. Spine Specific Execution Parameters
+
+### Data Storage
+1. General Settings
+2. RRDtool Proxy Server
+3. RRDtool Proxy Server - Backup
+
+### Visual
+1. Theme Settings
+2. Table Settings
+3. Graph/Data Source/Data Query Settings
+4. Log Management
+5. RRDtool Graph Watermark
+6. Log View Settings
+7. Real-time Graphs
+8. RRDtool Graph Font Control
+
+### Authentication
+1. General Settings
+2. Special Users
+3. Local Account Complexity Requirements
+4. Account Locking
+
+### Data Source Statistics
+1. Data Source Statistics
+2. Debugging
+
+### Performance
+1. On-demand RRD Update Settings
+2. Image Caching
+3. Process Interlocking
+
+### Spikes
+1. Spike Kill Settings
+2. Batch Spike Kill Settings
+
+### Mail/Reporting/DNS
+1. URL Linking
+2. Emailing Options
+3. SMTP Options
+4. Reporting Presets
+5. DNS Options
+
+
+### Log Settings
+1. 
 
 ## Plugins
 
