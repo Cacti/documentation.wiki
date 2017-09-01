@@ -92,15 +92,15 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
 
 ## Authentication Settings
 
-## Authentication Methods
+### Authentication Methods
 1. Basic Authentication
 2. Web Basic Authentication
 3. LDAP/AD Authentication
 4. Multiple LDAP/AD Authentication
 
-## User Templates
+### Special Users
 1. Template Accounts
-2. Guest Accounts
+2. Guest Account
 
 ### User Management
 1. Editing a User
