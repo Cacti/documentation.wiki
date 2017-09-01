@@ -209,7 +209,7 @@ As part of the rewrite of the Cacti documentation, I have pulled together the Ta
 4. Enabling/Disabling External Links
 5. Removing and External Link
 
-## Plugins
+### Plugins
 1. What is a Plugin
 2. Obtaining Plugins
 3. Testing Plugins
